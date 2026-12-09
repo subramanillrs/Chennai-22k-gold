@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-09T05:24:25.437745+05:30",
-  "updated_at": "2026-12-09T05:24:25.424299+05:30",
-  "verified_at": "2026-12-09T05:24:25.424299+05:30",
+  "checked_at": "2026-12-09T19:21:28.491117+05:30",
+  "updated_at": "2026-12-09T19:21:28.477994+05:30",
+  "verified_at": "2026-12-09T19:21:28.477994+05:30",
   "age_hours": 0.0,
   "source_count": 2,
   "single_source": false,
   "agreement": true,
   "livechennai_rate": 12010,
-  "goodreturns_rate": 12011,
+  "goodreturns_rate": 12010,
   "rate_22k": 12010,
   "webhook_configured": false
 }
