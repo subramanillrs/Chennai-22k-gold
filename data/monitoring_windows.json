@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Kolkata",
-  "updated_at": "2026-12-13T10:32:08.722748+05:30",
+  "updated_at": "2026-12-13T20:39:46.464884+05:30",
   "windows": {
     "AM": {
       "predicted_fix_time": "09:53",
@@ -13,6 +13,6 @@
       "duration_minutes": 85
     }
   },
-  "active_window": "AM",
+  "active_window": null,
   "poll_seconds": 10
 }
