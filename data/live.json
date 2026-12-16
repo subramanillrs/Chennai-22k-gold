@@ -4,9 +4,9 @@
   "currency": "INR",
   "city": "Chennai",
   "purity": "22K",
-  "date": "2026-12-16",
-  "time": "23:21:59",
-  "timestamp": "2026-12-16T23:21:59.937036+05:30",
+  "date": "2026-12-17",
+  "time": "03:00:20",
+  "timestamp": "2026-12-17T03:00:20.109683+05:30",
   "changed": false,
   "previous_rate_22k": 11710,
   "change": 0,
@@ -17,38 +17,38 @@
       "rate_24k": 12775,
       "rate_8g": 93680,
       "url": "https://www.livechennai.com/gold_silverrate.asp",
-      "fetched_at": "2026-12-16T23:21:59.936714+05:30"
+      "fetched_at": "2026-12-17T03:00:20.109355+05:30"
     },
     "goodreturns": {
       "source": "GoodReturns",
       "rate_22k": 11710,
       "url": "https://www.goodreturns.in/gold-rates/chennai.html",
-      "fetched_at": "2026-12-16T23:21:59.054743+05:30"
+      "fetched_at": "2026-12-17T03:00:19.637544+05:30"
     }
   },
   "source_update_times": [
-    "2026-12-16T23:21:59.936714+05:30",
-    "2026-12-16T23:21:59.054743+05:30"
+    "2026-12-17T03:00:20.109355+05:30",
+    "2026-12-17T03:00:19.637544+05:30"
   ],
   "source_rates": [
     11710,
     11710
   ],
   "sources_agree": true,
-  "last_checked_at": "2026-12-16T23:21:59.937036+05:30",
+  "last_checked_at": "2026-12-17T03:00:20.109683+05:30",
   "source": "LiveChennai (MJDMA verified)",
-  "last_checked": "2026-12-16T23:21:59.937036+05:30",
+  "last_checked": "2026-12-17T03:00:20.109683+05:30",
   "agreement": true,
-  "session": "PM",
+  "session": null,
   "rate_24k": 12775,
   "weight_1g": 11710,
   "weight_8g": 93680,
   "livechennai_rate": 11710,
   "goodreturns_rate": 11710,
-  "livechennai_fetched_at": "2026-12-16T23:21:59.936714+05:30",
-  "goodreturns_fetched_at": "2026-12-16T23:21:59.054743+05:30",
+  "livechennai_fetched_at": "2026-12-17T03:00:20.109355+05:30",
+  "goodreturns_fetched_at": "2026-12-17T03:00:19.637544+05:30",
   "livechennai_url": "https://www.livechennai.com/gold_silverrate.asp",
   "goodreturns_url": "https://www.goodreturns.in/gold-rates/chennai.html",
-  "updated_at": "2026-12-16T23:21:59.937036+05:30",
-  "verified_at": "2026-12-16T23:21:59.937036+05:30"
+  "updated_at": "2026-12-17T03:00:20.109683+05:30",
+  "verified_at": "2026-12-17T03:00:20.109683+05:30"
 }
