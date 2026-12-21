@@ -4,51 +4,42 @@
   "currency": "INR",
   "city": "Chennai",
   "purity": "22K",
-  "date": "2026-12-21",
-  "time": "22:15:13",
-  "timestamp": "2026-12-21T22:15:13.234740+05:30",
+  "date": "2026-12-22",
+  "time": "02:56:10",
+  "timestamp": "2026-12-22T02:56:10.247504+05:30",
   "changed": false,
   "previous_rate_22k": 11645,
   "change": 0,
   "sources": {
-    "livechennai": {
-      "source": "LiveChennai",
-      "rate_22k": 11645,
-      "rate_24k": 12704,
-      "rate_8g": 93160,
-      "url": "https://www.livechennai.com/gold_silverrate.asp",
-      "fetched_at": "2026-12-21T22:15:13.233971+05:30"
-    },
+    "livechennai": null,
     "goodreturns": {
       "source": "GoodReturns",
       "rate_22k": 11645,
       "url": "https://www.goodreturns.in/gold-rates/chennai.html",
-      "fetched_at": "2026-12-21T22:15:12.743251+05:30"
+      "fetched_at": "2026-12-22T02:56:10.040370+05:30"
     }
   },
   "source_update_times": [
-    "2026-12-21T22:15:13.233971+05:30",
-    "2026-12-21T22:15:12.743251+05:30"
+    "2026-12-22T02:56:10.040370+05:30"
   ],
   "source_rates": [
-    11645,
     11645
   ],
-  "sources_agree": true,
-  "last_checked_at": "2026-12-21T22:15:13.234740+05:30",
-  "source": "LiveChennai (MJDMA verified)",
-  "last_checked": "2026-12-21T22:15:13.234740+05:30",
-  "agreement": true,
-  "session": "PM",
+  "sources_agree": null,
+  "last_checked_at": "2026-12-22T02:56:10.247504+05:30",
+  "source": "GoodReturns (Fallback)",
+  "last_checked": "2026-12-22T02:56:10.247504+05:30",
+  "agreement": null,
+  "session": null,
   "rate_24k": 12704,
   "weight_1g": 11645,
   "weight_8g": 93160,
-  "livechennai_rate": 11645,
+  "livechennai_rate": null,
   "goodreturns_rate": 11645,
-  "livechennai_fetched_at": "2026-12-21T22:15:13.233971+05:30",
-  "goodreturns_fetched_at": "2026-12-21T22:15:12.743251+05:30",
-  "livechennai_url": "https://www.livechennai.com/gold_silverrate.asp",
+  "livechennai_fetched_at": null,
+  "goodreturns_fetched_at": "2026-12-22T02:56:10.040370+05:30",
+  "livechennai_url": null,
   "goodreturns_url": "https://www.goodreturns.in/gold-rates/chennai.html",
-  "updated_at": "2026-12-21T22:15:13.234740+05:30",
-  "verified_at": "2026-12-21T22:15:13.234740+05:30"
+  "updated_at": "2026-12-22T02:56:10.247504+05:30",
+  "verified_at": "2026-12-22T02:56:10.247504+05:30"
 }
