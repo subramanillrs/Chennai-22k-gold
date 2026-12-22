@@ -1,54 +1,54 @@
 {
-  "rate_22k": 11645,
-  "rate_8g": 93160,
+  "rate_22k": 11540,
+  "rate_8g": 92320,
   "currency": "INR",
   "city": "Chennai",
   "purity": "22K",
   "date": "2026-12-22",
-  "time": "04:59:51",
-  "timestamp": "2026-12-22T04:59:51.041884+05:30",
-  "changed": false,
+  "time": "13:37:23",
+  "timestamp": "2026-12-22T13:37:23.613293+05:30",
+  "changed": true,
   "previous_rate_22k": 11645,
-  "change": 0,
+  "change": -105,
   "sources": {
     "livechennai": {
       "source": "LiveChennai",
-      "rate_22k": 11645,
-      "rate_24k": 12704,
-      "rate_8g": 93160,
+      "rate_22k": 11540,
+      "rate_24k": 12589,
+      "rate_8g": 92320,
       "url": "https://www.livechennai.com/gold_silverrate.asp",
-      "fetched_at": "2026-12-22T04:59:51.041508+05:30"
+      "fetched_at": "2026-12-22T13:37:23.612627+05:30"
     },
     "goodreturns": {
       "source": "GoodReturns",
-      "rate_22k": 11645,
+      "rate_22k": 11540,
       "url": "https://www.goodreturns.in/gold-rates/chennai.html",
-      "fetched_at": "2026-12-22T04:59:50.010205+05:30"
+      "fetched_at": "2026-12-22T13:37:22.764172+05:30"
     }
   },
   "source_update_times": [
-    "2026-12-22T04:59:51.041508+05:30",
-    "2026-12-22T04:59:50.010205+05:30"
+    "2026-12-22T13:37:23.612627+05:30",
+    "2026-12-22T13:37:22.764172+05:30"
   ],
   "source_rates": [
-    11645,
-    11645
+    11540,
+    11540
   ],
   "sources_agree": true,
-  "last_checked_at": "2026-12-22T04:59:51.041884+05:30",
+  "last_checked_at": "2026-12-22T13:37:23.613293+05:30",
   "source": "LiveChennai (MJDMA verified)",
-  "last_checked": "2026-12-22T04:59:51.041884+05:30",
+  "last_checked": "2026-12-22T13:37:23.613293+05:30",
   "agreement": true,
-  "session": null,
-  "rate_24k": 12704,
-  "weight_1g": 11645,
-  "weight_8g": 93160,
-  "livechennai_rate": 11645,
-  "goodreturns_rate": 11645,
-  "livechennai_fetched_at": "2026-12-22T04:59:51.041508+05:30",
-  "goodreturns_fetched_at": "2026-12-22T04:59:50.010205+05:30",
+  "session": "AM",
+  "rate_24k": 12589,
+  "weight_1g": 11540,
+  "weight_8g": 92320,
+  "livechennai_rate": 11540,
+  "goodreturns_rate": 11540,
+  "livechennai_fetched_at": "2026-12-22T13:37:23.612627+05:30",
+  "goodreturns_fetched_at": "2026-12-22T13:37:22.764172+05:30",
   "livechennai_url": "https://www.livechennai.com/gold_silverrate.asp",
   "goodreturns_url": "https://www.goodreturns.in/gold-rates/chennai.html",
-  "updated_at": "2026-12-22T04:59:51.041884+05:30",
-  "verified_at": "2026-12-22T04:59:51.041884+05:30"
+  "updated_at": "2026-12-22T13:37:23.613293+05:30",
+  "verified_at": "2026-12-22T13:37:23.613293+05:30"
 }
