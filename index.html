@@ -4078,14 +4078,17 @@ let chartViewMode = "spline";
       const days = Math.max(1, Math.round((nowMs - pDate.getTime()) / (1000 * 60 * 60 * 24)));
       weightedDays += days * cost;
 
+      const safeDate = esc(lot.date || "—");
+      const safeNote = esc(lot.note || "Holding lot");
+      const safeAriaDate = esc(lot.date || "this date");
       const tr = document.createElement("tr");
       tr.innerHTML = `
-        <td><strong>${lot.date || "—"}</strong><br><small style="color:var(--ink-faint);">${lot.note || "Holding lot"}</small></td>
+        <td><strong>${safeDate}</strong><br><small style="color:var(--ink-faint);">${safeNote}</small></td>
         <td><b>${w.toFixed(2)}g</b><br><small style="color:var(--ink-soft);">${(w / 8).toFixed(2)} Sov</small></td>
         <td>₹ ${r.toLocaleString("en-IN")}<br><small style="color:var(--ink-faint);">₹ ${Math.round(cost).toLocaleString("en-IN")}</small></td>
         <td><b>₹ ${Math.round(cur).toLocaleString("en-IN")}</b></td>
         <td style="color:${isUp ? "var(--good)" : "var(--bad)"}; font-weight:700;">${isUp ? "+" : ""}₹ ${Math.round(pnl).toLocaleString("en-IN")}<br><small>${isUp ? "+" : ""}${pnlPct.toFixed(1)}%</small></td>
-        <td><button class="port-del-btn" data-idx="${idx}" type="button" aria-label="Delete purchase from ${lot.date || 'this date'}, ${w.toFixed(2)} grams">✕</button></td>
+        <td><button class="port-del-btn" data-idx="${idx}" type="button" aria-label="Delete purchase from ${safeAriaDate}, ${w.toFixed(2)} grams">✕</button></td>
       `;
       tableBody.appendChild(tr);
     });
