@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:40:39.271374+05:30",
+  "generated_at": "2027-01-01T01:54:30.178071+05:30",
   "all_time_high": {
     "rate_22k": 16800,
     "date": "2026-01-29"
@@ -9,21 +9,21 @@
     "date": "2023-10-04"
   },
   "current_month": {
-    "month": "2026-12",
-    "average_22k": 11737,
-    "high": 12100,
-    "low": 11485
+    "month": "2027-01",
+    "average_22k": 11550,
+    "high": 11550,
+    "low": 11550
   },
   "current_year": {
-    "year": "2026",
-    "average_22k": 13422,
-    "high": 16800,
-    "low": 11420
+    "year": "2027",
+    "average_22k": 11550,
+    "high": 11550,
+    "low": 11550
   },
   "last_30_records": {
-    "average_22k": 11750,
+    "average_22k": 11748,
     "high": 12100,
     "low": 11485
   },
-  "total_records": 1541
+  "total_records": 1542
 }
