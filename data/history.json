@@ -18797,5 +18797,23 @@
     "agreement": true,
     "livechennai_rate": 11590,
     "goodreturns_rate": 11550
+  },
+  {
+    "date": "2027-01-03",
+    "time": "00:21:07",
+    "timestamp": "2027-01-03T00:21:07.909078+05:30",
+    "session": null,
+    "rate_22k": 11590,
+    "rate_24k": 12644,
+    "weight_1g": 11590,
+    "weight_8g": 92720,
+    "rate_8g": 92720,
+    "changed": false,
+    "source": "LiveChennai (MJDMA verified)",
+    "source_url": "https://www.livechennai.com/gold_silverrate.asp",
+    "type": "intraday",
+    "agreement": true,
+    "livechennai_rate": 11590,
+    "goodreturns_rate": 11550
   }
 ]
